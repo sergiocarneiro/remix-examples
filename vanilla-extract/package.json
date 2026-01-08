@@ -31,7 +31,7 @@
     "@vanilla-extract/esbuild-plugin": "^2.1.0",
     "eslint": "^8.20.0",
     "npm-run-all": "^4.1.5",
-    "tsup": "^6.2.3",
+    "tsup": "^8.5.1",
     "typescript": "^4.7.4"
   },
   "engines": {
